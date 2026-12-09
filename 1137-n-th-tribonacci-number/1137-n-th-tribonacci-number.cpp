@@ -1,0 +1,13 @@
+class Solution {
+public:
+    int tribonacci(int n) {
+        long long a=0,b=1,c=1;
+        for(int i=0;i<n;i++){
+            int temp=a;
+            a=b;
+            b=c;
+            c=temp+a+b;
+        }
+        return (int)a;
+    }
+};  
